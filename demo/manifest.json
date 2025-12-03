@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Web Assistant",
+  "version": "0.1.0",
+  "description": "A browser extension for translate, summarize, copy, and vocabulary study.",
+  "permissions": [
+    "contextMenus",
+    "storage",
+    "activeTab",
+    "scripting",
+    "clipboardWrite",
+    "notifications",
+    "alarms"
+  ],
+  "host_permissions": [
+    "http://localhost:5000/*",
+    "http://localhost:5050/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+  "default_title": "Smart Web Assistant",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html"
+}

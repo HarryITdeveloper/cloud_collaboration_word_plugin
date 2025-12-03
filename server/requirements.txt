@@ -1,0 +1,7 @@
+flask==3.0.3
+flask-cors==4.0.1
+flask-jwt-extended==4.6.0
+flask-sqlalchemy==3.1.1
+sqlalchemy==2.0.38
+bcrypt==4.1.2
+
